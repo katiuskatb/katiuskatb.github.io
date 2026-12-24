@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smile Studio | Clínica Odontológica · Dra. Katiuska Terán</title>
+  <meta
+    name="description"
+    content="Smile Studio by Dra. Katiuska Terán en Barrio Obrero, San Cristóbal. Alta Estética Dental, Diseño de Sonrisa, Carillas en Resina Estratificada y Porcelana, Rehabilitación Oral, Implantes, Ortodoncia y Armonización Orofacial."
+  />
+
+  <!-- Open Graph / WhatsApp Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Smile Studio | Clínica Odontológica · Dra. Katiuska Terán" />
+  <meta
+    property="og:description"
+    content="Volver a sonreír… es posible ✨ Alta Estética Dental, Diseño de Sonrisa y Rehabilitación Oral en Barrio Obrero, San Cristóbal."
+  />
+  <meta property="og:image" content="https://katiuskatb.github.io/assets/hero-clinic.jpg" />
+  <meta name="theme-color" content="#111014" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="style.css?v=1" />
+</head>
+<body>
+  <!-- Seasonal Announcement Banner -->
+  <div class="top-banner">
+    <a href="https://katiuskatb.github.io/navidad-smile-studio/" class="top-banner-link">
+      <span>🎄 ¡Felices Fiestas! Abre nuestra sorpresa interactiva de Navidad</span>
+      <span class="banner-arrow" aria-hidden="true">→</span>
+    </a>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Smile Studio — Inicio">
+        <svg class="brand-mark" viewBox="0 0 64 64" width="42" height="42" fill="none" aria-hidden="true">
+          <path
+            d="M32 5C17.088 5 5 17.088 5 32c0 14.912 12.088 27 27 27 8.4 0 15.9-3.83 20.85-9.84"
+            stroke="currentColor"
+            stroke-width="2.6"
+            stroke-linecap="round"
+          />
+          <path
+            d="M55.8 43.2A26.9 26.9 0 0 0 59 32c0-11.2-6.82-20.8-16.54-24.88"
+            stroke="currentColor"
+            stroke-width="2.6"
+            stroke-linecap="round"
+          />
+          <path
+            d="M39.5 22.5c-1.8-2.4-5-3.7-8.4-3.4-4.2.3-7.3 2.8-7.3 6.2 0 3.7 3.2 5.2 8.2 6.3 4.8 1 7.9 2.7 7.9 6.6 0 4-3.7 6.8-8.8 6.8-3.8 0-7.2-1.5-9.2-4"
+            stroke="currentColor"
+            stroke-width="3.2"
+            stroke-linecap="round"
+          />
+          <path
+            d="M23.5 47.2c2.5 1.8 5.4 2.7 8.5 2.7 3.1 0 6-.9 8.5-2.7"
+            stroke="#c9a45c"
+            stroke-width="2.2"
+            stroke-linecap="round"
+          />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">SMILE STUDIO</span>
+          <span class="brand-sub">BY DRA. KATIUSKA TERÁN</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navegación principal">
+        <a href="#especialidades">Especialidades</a>
+        <a href="#doctora">Dra. Katiuska</a>
+        <a href="#experiencia">Tu Proceso</a>
+        <a href="#preguntas">Preguntas</a>
+        <a href="#contacto">Ubicación</a>
+      </nav>
+
+      <div class="header-actions">
+        <a
+          class="btn btn-plum btn-sm"
+          href="https://wa.me/584129765615?text=Hola%20Dra.%20Katiuska%20%F0%9F%91%8B%E2%9C%A8%20Me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Smile%20Studio%20%F0%9F%A6%B7"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Agendar cita
+        </a>
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav" class="nav-mobile" aria-label="Menú móvil" hidden>
+      <a href="#especialidades">Especialidades</a>
+      <a href="#doctora">Dra. Katiuska Terán</a>
+      <a href="#experiencia">Tu Proceso</a>
+      <a href="#preguntas">Preguntas Frecuentes</a>
+      <a href="#contacto">Ubicación y Contacto</a>
+      <a
+        class="btn btn-plum"
+        href="https://wa.me/584129765615?text=Hola%20Dra.%20Katiuska%20%F0%9F%91%8B%E2%9C%A8%20Me%20gustar%C3%ADa%20agendar%20una%20cita%20en%20Smile%20Studio%20%F0%9F%A6%B7"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        🦷 Agendar cita por WhatsApp
+      </a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-glow hero-glow-left" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-right" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            <span>BARRIO OBRERO · SAN CRISTÓBAL, VENEZUELA</span>
+          </div>
+
+          <h1 class="hero-title">
+            Volver a sonreír…<br />
+            <em>es posible.</em>
+          </h1>
+
+          <p class="hero-lead">
+            En <strong>Smile Studio</strong> unimos ciencia, planificación digital y alta estética dental
+            para elevar tu expresión con resultados naturales, armónicos y duraderos.
+          </p>
+
+          <div class="hero-ctas">
+            <a
+              class="btn btn-plum btn-lg"
+              href="https://wa.me/584129765615?text=Hola%20Dra.%20Katiuska%20%F0%9F%91%8B%E2%9C%A8%20Vi%20la%20p%C3%A1gina%20de%20Smile%20Studio%20y%20quiero%20agendar%20una%20valoraci%C3%B3n%20%F0%9F%A6%B7"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              🦷 Agendar valoración
+            </a>
+            <a class="btn btn-outline btn-lg" href="#especialidades">
+              Ver especialidades
+            </a>
+          </div>
+
+          <div class="hero-metrics" aria-label="Indicadores de la clínica">
+            <div class="metric">
+              <strong>+38K</strong>
+              <span>Comunidad en Instagram</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric">
+              <strong>6+</strong>
+              <span>Especialidades integrales</span>
+            </div>
+            <div class="metric-divider" aria-hidden="true"></div>
+            <div class="metric">
+              <strong>100%</strong>
+              <span>Estética personalizada</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="hero-photo-frame">
+            <img
+              src="assets/hero-clinic.jpg"
+              alt="Interior moderno en mármol blanco y madera acanalada de Smile Studio Clínica Odontológica"
+              width="900"
+              height="620"
+            />
+            <div class="hero-floating-card">
+              <span class="floating-badge">ALTA ESTÉTICA DENTAL</span>
+              <p class="floating-quote">“Eleva tu expresión. Eleva tu sonrisa.”</p>
+              <span class="floating-author">— Dra. Katiuska Terán · CEO</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy Band (Obsidian Luxury) -->
+    <section class="philosophy-band">
+      <div class="container">
+        <div class="philosophy-header reveal">
+          <span class="section-tag tag-gold">NUESTRA FILOSOFÍA</span>
+          <h2 class="section-title light">
+            Detrás de cada sonrisa natural hay <em>ciencia, planificación y detalle.</em>
+          </h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-icon">✦</div>
+            <h3>Estética Natural</h3>
+            <p>
+              Diseñamos sonrisas a la medida de tus facciones, evitando resultados artificiales y
+              respetando siempre la salud de tus dientes.
+            </p>
+          </article>
+          <article class="pillar-card reveal">
+            <div class="pillar-icon">◈</div>
+            <h3>Precisión Clínica</h3>
+            <p>
+              Materiales de última generación en resina estratificada, porcelana y zirconia junto a
+              nuestro laboratorio aliado <strong>@smiledentallabsc</strong>.
+            </p>
+          </article>
+          <article class="pillar-card reveal">
+            <div class="pillar-icon">♡</div>
+            <h3>Trato Cercano y Empático</h3>
+            <p>
+              No estás sola ni solo en este proceso: te acompañamos con calma, claridad y confort en
+              cada cita.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Specialties & Treatments -->
+    <section class="section" id="especialidades">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-tag">ESPECIALIDADES</span>
+            <h2 class="section-title">
+              Tu sonrisa en su <em>mejor versión</em>
+            </h2>
+          </div>
+          <p class="section-desc">
+            Odontología integral y de alta estética en un mismo espacio, respaldada por un equipo
+            multidisciplinario de especialistas.
+          </p>
+        </div>
+
+        <!-- Interactive Category Filter -->
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrar tratamientos">
+          <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">
+            Todos
+          </button>
+          <button class="filter-btn" type="button" data-filter="estetica" role="tab" aria-selected="false">
+            Alta Estética
+          </button>
+          <button class="filter-btn" type="button" data-filter="rehabilitacion" role="tab" aria-selected="false">
+            Rehabilitación e Implantes
+          </button>
+          <button class="filter-btn" type="button" data-filter="integral" role="tab" aria-selected="false">
+            Ortodoncia y Salud Integral
+          </button>
+        </div>
+
+        <div class="services-grid" id="services-grid">
+          <!-- Featured Flagship Card -->
+          <article class="service-card featured reveal" data-category="estetica">
+            <div class="service-top">
+              <span class="service-badge">ESPECIALIDAD INSIGNIA</span>
+              <span class="service-num">01</span>
+            </div>
+            <h3>Diseño de Sonrisa &amp; Carillas</h3>
+            <p>
+              Carillas en <strong>resina estratificada</strong> de alta estética y
+              <strong>carillas de porcelana</strong> diseñadas para armonizar forma, color y
+              proporción con un acabado ultra natural.
+            </p>
+            <ul class="service-list">
+              <li>Resina estratificada artesanal</li>
+              <li>Carillas y lentes cerámicos en porcelana</li>
+              <li>Aclaramiento dental profesional</li>
+            </ul>
+            <a
+              class="service-link"
+              href="https://wa.me/584129765615?text=Hola%20Smile%20Studio%20%E2%9C%A8%20Quiero%20informaci%C3%B3n%20sobre%20Dise%C3%B1o%20de%20Sonrisa%20y%20Carillas%20%F0%9F%A6%B7"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar por WhatsApp <span>→</span>
+            </a>
+          </article>
+
+          <article class="service-card reveal" data-category="rehabilitacion">
+            <div class="service-top">
+              <span class="service-badge subtle">REHABILITACIÓN</span>
+              <span class="service-num">02</span>
+            </div>
+            <h3>Rehabilitación Oral &amp; Prótesis Fija</h3>
+            <p>
+              Recupera la función masticatoria y la estética dental con coronas en porcelana,
+              zirconia, puentes fijos y reconstrucciones integrales.
+            </p>
+            <ul class="service-list">
+              <li>Coronas libres de metal y zirconia</li>
+              <li>Puentes fijos de alta naturalidad</li>
+              <li>Reconstrucción funcional completa</li>
+            </ul>
+            <a
+              class="service-link"
+              href="https://wa.me/584129765615?text=Hola%20Smile%20Studio%20%E2%9C%A8%20Quiero%20informaci%C3%B3n%20sobre%20Rehabilitaci%C3%B3n%20Oral%20y%20Pr%C3%B3tesis%20Fija%20%F0%9F%A6%B7"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar por WhatsApp <span>→</span>
+            </a>
+          </article>
+
+          <article class="service-card reveal" data-category="rehabilitacion">
+            <div class="service-top">
+              <span class="service-badge subtle">CIRUGÍA</span>
+              <span class="service-num">03</span>
+            </div>
+            <h3>Cirugía Bucal e Implantes</h3>
+            <p>
+              Reemplazo seguro y definitivo de piezas ausentes mediante implantes dentales y
+              procedimientos quirúrgicos mínimamente invasivos.
+            </p>
+            <ul class="service-list">
+              <li>Implantes dentales oseointegrados</li>
+              <li>Extracción de cordales y cirugía bucal</li>
+              <li>Planificación precisa y segura</li>
+            </ul>
+            <a
+              class="service-link"
+              href="https://wa.me/584129765615?text=Hola%20Smile%20Studio%20%E2%9C%A8%20Quiero%20informaci%C3%B3n%20sobre%20Cirug%C3%ADa%20Bucal%20e%20Implantes%20%F0%9F%A6%B7"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar por WhatsApp <span>→</span>
+            </a>
+          </article>
+
+          <article class="service-card reveal" data-category="estetica">
+            <div class="service-top">
+              <span class="service-badge subtle">ESTÉTICA FACIAL</span>
+              <span class="service-num">04</span>
+            </div>
+            <h3>Armonización Orofacial</h3>
+            <p>
+              Realce sutil y equilibrado del tercio facial para complementar tu sonrisa respetando
+              siempre tu expresión y rasgos naturales.
+            </p>
+            <ul class="service-list">
+              <li>Evaluación facial personalizada</li>
+              <li>Equilibrio labial y perfilado natural</li>
+              <li>Resultados armónicos y discretos</li>
+            </ul>
+            <a
+              class="service-link"
+              href="https://wa.me/584129765615?text=Hola%20Smile%20Studio%20%E2%9C%A8%20Quiero%20informaci%C3%B3n%20sobre%20Armonizaci%C3%B3n%20Orofacial%20%F0%9F%A6%B7"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar por WhatsApp <span>→</span>
+            </a>
+          </article>
+
+          <article class="service-card reveal" data-category="integral">
+            <div class="service-top">
+              <span class="service-badge subtle">ALINEACIÓN</span>
+              <span class="service-num">05</span>
+            </div>
+            <h3>Ortodoncia</h3>
+            <p>
+              Corrección de mordida y alineación dental para jóvenes y adultos, preparando bases
+              saludables para una sonrisa duradera.
+            </p>
+            <ul class="service-list">
+              <li>Diagnóstico y seguimiento continuo</li>
+              <li>Ortodoncia estética y convencional</li>
+              <li>Corrección funcional de la mordida</li>
+            </ul>
+            <a
+              class="service-link"
+              href="https://wa.me/584129765615?text=Hola%20Smile%20Studio%20%E2%9C%A8%20Quiero%20informaci%C3%B3n%20sobre%20Ortodoncia%20%F0%9F%A6%B7"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar por WhatsApp <span>→</span>
+            </a>
+          </article>
+
+          <article class="service-card reveal" data-category="integral">
+            <div class="service-top">
+              <span class="service-badge subtle">SALUD BUCAL</span>
+              <span class="service-num">06</span>
+            </div>
+            <h3>Endodoncia, Periodoncia y Prevención</h3>
+            <p>
+              Cuidado integral de tus dientes y encías: limpiezas profundas, tratamiento de
+              conductos y odontología general preventiva.
+            </p>
+            <ul class="service-list">
+              <li>Limpieza dental profunda y profilaxis</li>
+              <li>Endodoncia conservadora</li>
+              <li>Tratamiento periodontal y salud gingival</li>
+            </ul>
+            <a
+              class="service-link"
+              href="https://wa.me/584129765615?text=Hola%20Smile%20Studio%20%E2%9C%A8%20Quiero%20agendar%20una%20Limpieza%20o%20Consulta%20General%20%F0%9F%A6%B7"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar por WhatsApp <span>→</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Dra. Katiuska Terán -->
+    <section class="section section-tinted" id="doctora">
+      <div class="container doctor-grid">
+        <div class="doctor-media reveal">
+          <div class="doctor-photo-main">
+            <img
+              src="assets/smile-aesthetics.jpg"
+              alt="Sonrisa natural de alta estética dental en Smile Studio"
+              loading="lazy"
+            />
+          </div>
+          <div class="doctor-photo-accent">
+            <img
+              src="assets/treatment-precision.jpg"
+              alt="Planificación digital y estética dental de precisión"
+              loading="lazy"
+            />
+          </div>
+        </div>
+
+        <div class="doctor-copy reveal">
+          <span class="section-tag">DIRECCIÓN CLÍNICA</span>
+          <h2 class="section-title">
+            Dra. Katiuska Terán<br />
+            <em>Alta Estética Dental</em>
+          </h2>
+          <p class="doctor-lead">
+            CEO y fundadora de <strong>Smile Studio</strong>, especialista apasionada por devolver
+            la confianza a través de sonrisas naturales, saludables y cuidadosamente planificadas.
+          </p>
+
+          <ul class="credentials-list">
+            <li>
+              <span class="cred-icon">💎</span>
+              <div>
+                <strong>Alta Estética Dental &amp; Diseño de Sonrisa</strong>
+                <span>Especializada en carillas en resina estratificada y porcelana</span>
+              </div>
+            </li>
+            <li>
+              <span class="cred-icon">🇧🇷</span>
+              <div>
+                <strong>R1 Rehabilitación Oral (Brasil)</strong>
+                <span>Formación continua internacional en rehabilitación estética y funcional</span>
+              </div>
+            </li>
+            <li>
+              <span class="cred-icon">🦷</span>
+              <div>
+                <strong>Equipo Multidisciplinario</strong>
+                <span>Especialistas en ortodoncia, cirugía, implantes, endodoncia y periodoncia</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="doctor-actions">
+            <a
+              class="btn btn-plum"
+              href="https://www.instagram.com/dra.katiuskateran/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              @dra.katiuskateran
+            </a>
+            <a
+              class="btn btn-outline"
+              href="https://www.instagram.com/smilestudio.clinic/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              @smilestudio.clinic
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patient Journey -->
+    <section class="section" id="experiencia">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="section-tag">TU EXPERIENCIA</span>
+          <h2 class="section-title">
+            Un proceso pensado para tu <em>tranquilidad</em>
+          </h2>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <span class="step-number">01</span>
+            <h3>Valoración y Escucha</h3>
+            <p>
+              Conversamos sobre lo que deseas mejorar y realizamos un diagnóstico completo de tu
+              salud dental y estética facial.
+            </p>
+          </article>
+          <article class="step-card reveal">
+            <span class="step-number">02</span>
+            <h3>Planificación a tu Medida</h3>
+            <p>
+              Diseñamos un plan transparente por etapas, eligiendo los materiales ideales según tus
+              necesidades y estilo de vida.
+            </p>
+          </article>
+          <article class="step-card reveal">
+            <span class="step-number">03</span>
+            <h3>Tu Nueva Sonrisa</h3>
+            <p>
+              Ejecutamos cada detalle con precisión y suavidad para que disfrutes una sonrisa
+              natural, sana y segura.
+            </p>
+          </article>
+        </div>
+
+        <!-- Gift Card Highlight -->
+        <div class="gift-banner reveal">
+          <div class="gift-banner-copy">
+            <span class="section-tag tag-gold">REGALA BIENESTAR</span>
+            <h3>¿Quieres regalar una sonrisa especial?</h3>
+            <p>
+              Pregunta por nuestras <strong>Smile Studio Gift Cards</strong> para limpiezas,
+              aclaramientos o tratamientos estéticos.
+            </p>
+          </div>
+          <a
+            class="btn btn-gold"
+            href="https://wa.me/584129765615?text=Hola%20Smile%20Studio%20%F0%9F%8E%81%E2%9C%A8%20Me%20gustar%C3%ADa%20informaci%C3%B3n%20sobre%20las%20Gift%20Cards%20de%20regalo%20%F0%9F%A6%B7"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            🎁 Solicitar Gift Card
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="section section-tinted" id="preguntas">
+      <div class="container faq-container">
+        <div class="section-head center reveal">
+          <span class="section-tag">PREGUNTAS FRECUENTES</span>
+          <h2 class="section-title">Resolvemos tus <em>dudas</em></h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>¿Cuál es la diferencia entre carillas en resina estratificada y porcelana?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" hidden>
+              <p>
+                Ambas logran resultados estéticos hermosos y naturales. Las <strong>carillas en resina estratificada</strong> se esculpen directamente sobre el diente en capas artísticas y permiten ajustes rápidos; las <strong>carillas de porcelana</strong> ofrecen máxima estabilidad de color, translucidez y durabilidad a largo plazo. En tu valoración te orientamos sobre la mejor opción para ti.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>¿Cómo puedo agendar mi primera cita de valoración?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" hidden>
+              <p>
+                Solo debes escribirnos directamente a nuestro WhatsApp oficial <strong>+58 412-9765615</strong> indicando el motivo de tu consulta. Nuestro equipo coordinará el horario más cómodo para recibirte en Barrio Obrero, San Cristóbal.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>¿Los procedimientos son dolorosos?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" hidden>
+              <p>
+                Trabajamos con técnicas modernas, delicadas y anestesia local cuando es necesaria para priorizar tu comodidad. Nos tomamos el tiempo para explicarte cada paso con calma y sin prisas.
+              </p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>¿Atienden otras especialidades además de diseño de sonrisa?</span>
+              <span class="faq-plus" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-a" hidden>
+              <p>
+                Sí. Contamos con un equipo integral para cuidar toda tu salud bucal: odontología general, limpiezas profundas, ortodoncia, endodoncia, periodoncia, cirugía bucal, implantes, rehabilitación oral y armonización orofacial.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Location -->
+    <section class="section contact-section" id="contacto">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <span class="section-tag tag-gold">VISÍTANOS</span>
+            <h2 class="section-title light">
+              Una sonrisa natural <em>lo cambia todo.</em>
+            </h2>
+            <p class="contact-desc">
+              Agenda tu valoración en <strong>Smile Studio</strong> y da el primer paso hacia la
+              sonrisa que siempre soñaste.
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-row">
+                <span class="contact-ico">📍</span>
+                <div>
+                  <strong>Ubicación</strong>
+                  <span>Barrio Obrero, San Cristóbal · Estado Táchira, Venezuela</span>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-ico">💬</span>
+                <div>
+                  <strong>WhatsApp Citas</strong>
+                  <a href="https://wa.me/584129765615" target="_blank" rel="noopener noreferrer">
+                    +58 412-9765615
+                  </a>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-ico">📸</span>
+                <div>
+                  <strong>Instagram</strong>
+                  <span>
+                    <a href="https://www.instagram.com/smilestudio.clinic/" target="_blank" rel="noopener noreferrer">@smilestudio.clinic</a>
+                    ·
+                    <a href="https://www.instagram.com/dra.katiuskateran/" target="_blank" rel="noopener noreferrer">@dra.katiuskateran</a>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-cta-box">
+            <div class="cta-panel">
+              <span class="cta-kicker">ATENCIÓN PERSONALIZADA</span>
+              <h3>Reserva tu cita hoy</h3>
+              <p>
+                Escríbenos por WhatsApp y te ayudamos a elegir el mejor día y horario para tu
+                consulta.
+              </p>
+              <a
+                class="btn btn-wa-solid btn-lg full"
+                href="https://wa.me/584129765615?text=Hola%20Dra.%20Katiuska%20%F0%9F%91%8B%E2%9C%A8%20Quiero%20agendar%20una%20cita%20en%20Smile%20Studio%20%F0%9F%A6%B7"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                💬 Escribir por WhatsApp
+              </a>
+              <a
+                class="btn btn-ghost-light full"
+                href="https://www.instagram.com/smilestudio.clinic/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Ver casos reales en Instagram
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>SMILE STUDIO</strong>
+        <span>By Dra. Katiuska Terán · Barrio Obrero, San Cristóbal</span>
+      </div>
+      <div class="footer-links">
+        <a href="#especialidades">Especialidades</a>
+        <a href="#doctora">Dra. Katiuska</a>
+        <a href="https://katiuskatb.github.io/navidad-smile-studio/">🎄 Sorpresa Navideña</a>
+        <a href="https://www.instagram.com/smilestudio.clinic/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    class="wa-float"
+    href="https://wa.me/584129765615?text=Hola%20Smile%20Studio%20%F0%9F%91%8B%E2%9C%A8%20Me%20gustar%C3%ADa%20agendar%20una%20cita%20%F0%9F%A6%B7"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Agendar cita por WhatsApp"
+    title="Agendar cita por WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" width="24" height="24" fill="currentColor" aria-hidden="true">
+      <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.26.59 4.47 1.71 6.41L3.1 28.8l6.58-1.73a12.74 12.74 0 0 0 6.32 1.67h.01c7.06 0 12.8-5.74 12.8-12.8s-5.74-12.74-12.806-12.74zm7.48 18.08c-.31.88-1.82 1.68-2.52 1.78-.65.1-1.47.14-2.37-.15-.55-.18-1.26-.41-2.16-.8-3.8-1.64-6.28-5.48-6.47-5.73-.19-.25-1.55-2.06-1.55-3.93 0-1.87.98-2.79 1.33-3.17.35-.38.76-.48 1.01-.48.25 0 .51 0 .73.01.24.01.55-.09.86.66.31.76 1.07 2.62 1.17 2.81.09.19.16.41.03.66-.13.25-.19.41-.38.63-.19.22-.4.49-.57.66-.19.19-.39.4-.17.78.22.38.98 1.62 2.11 2.62 1.45 1.29 2.67 1.69 3.05 1.88.38.19.6.16.82-.09.22-.25.95-1.11 1.2-1.49.25-.38.5-.31.85-.19.35.13 2.21 1.04 2.59 1.23.38.19.63.28.72.44.1.16.1.92-.21 1.8z"/>
+    </svg>
+    <span>Agendar cita</span>
+  </a>
+
+  <script src="script.js?v=1" defer></script>
+</body>
+</html>
