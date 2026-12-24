@@ -27,7 +27,7 @@
     rel="stylesheet"
   />
 
-  <link rel="stylesheet" href="style.css?v=1" />
+  <link rel="stylesheet" href="style.css?v=2" />
 </head>
 <body>
   <!-- Seasonal Announcement Banner -->
@@ -75,10 +75,10 @@
       </a>
 
       <nav class="nav-desktop" aria-label="Navegación principal">
+        <a href="#casos">Casos Reales</a>
         <a href="#especialidades">Especialidades</a>
         <a href="#doctora">Dra. Katiuska</a>
         <a href="#experiencia">Tu Proceso</a>
-        <a href="#preguntas">Preguntas</a>
         <a href="#contacto">Ubicación</a>
       </nav>
 
@@ -106,6 +106,7 @@
 
     <!-- Mobile Navigation Drawer -->
     <nav id="mobile-nav" class="nav-mobile" aria-label="Menú móvil" hidden>
+      <a href="#casos">Casos Reales (Antes y Después)</a>
       <a href="#especialidades">Especialidades</a>
       <a href="#doctora">Dra. Katiuska Terán</a>
       <a href="#experiencia">Tu Proceso</a>
@@ -154,8 +155,8 @@
             >
               🦷 Agendar valoración
             </a>
-            <a class="btn btn-outline btn-lg" href="#especialidades">
-              Ver especialidades
+            <a class="btn btn-outline btn-lg" href="#casos">
+              Ver casos reales
             </a>
           </div>
 
@@ -166,7 +167,7 @@
             </div>
             <div class="metric-divider" aria-hidden="true"></div>
             <div class="metric">
-              <strong>6+</strong>
+              <strong>8</strong>
               <span>Especialidades integrales</span>
             </div>
             <div class="metric-divider" aria-hidden="true"></div>
@@ -234,8 +235,194 @@
       </div>
     </section>
 
+    <!-- Real Cases Gallery (Before & After) -->
+    <section class="section section-gallery" id="casos">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-tag">PORTAFOLIO CLÍNICO</span>
+            <h2 class="section-title">
+              Resultados reales: <em>Antes y Después</em>
+            </h2>
+          </div>
+          <p class="section-desc">
+            Cada sonrisa que ves aquí es un caso real realizado en <strong>Smile Studio</strong>.
+            Toca cualquier fotografía para verla en detalle.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filtrar casos reales">
+          <button class="case-filter-btn active" type="button" data-case-filter="all" role="tab" aria-selected="true">
+            Todos (18)
+          </button>
+          <button class="case-filter-btn" type="button" data-case-filter="diseno" role="tab" aria-selected="false">
+            Diseño de Sonrisa
+          </button>
+          <button class="case-filter-btn" type="button" data-case-filter="rehabilitacion" role="tab" aria-selected="false">
+            Rehabilitación Oral
+          </button>
+          <button class="case-filter-btn" type="button" data-case-filter="restauracion" role="tab" aria-selected="false">
+            Ortodoncia y Restauración
+          </button>
+        </div>
+
+        <div class="cases-grid" id="cases-grid">
+          <button class="case-card reveal" type="button" data-case-cat="diseno" data-src="assets/casos/caso-diseno-facial-1.jpg" data-title="Diseño de Sonrisa · Armonía Facial" data-tag="Diseño de Sonrisa">
+            <img src="assets/casos/caso-diseno-facial-1.jpg" alt="Antes y después de Diseño de Sonrisa facial completo en Smile Studio" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Diseño de Sonrisa</span>
+              <strong>Armonía Facial Completa</strong>
+            </div>
+          </button>
+
+          <button class="case-card reveal" type="button" data-case-cat="diseno" data-src="assets/casos/caso-diseno-facial-2.jpg" data-title="Diseño de Sonrisa Natural" data-tag="Diseño de Sonrisa">
+            <img src="assets/casos/caso-diseno-facial-2.jpg" alt="Antes y después de Diseño de Sonrisa natural femenino" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Diseño de Sonrisa</span>
+              <strong>Naturalidad y Proporción</strong>
+            </div>
+          </button>
+
+          <button class="case-card reveal" type="button" data-case-cat="diseno" data-src="assets/casos/caso-diseno-masculino-1.jpg" data-title="Diseño de Sonrisa Masculino" data-tag="Diseño de Sonrisa">
+            <img src="assets/casos/caso-diseno-masculino-1.jpg" alt="Antes y después de Diseño de Sonrisa masculino en Smile Studio" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Diseño de Sonrisa</span>
+              <strong>Estética Dental Masculina</strong>
+            </div>
+          </button>
+
+          <button class="case-card reveal" type="button" data-case-cat="rehabilitacion" data-src="assets/casos/caso-rehab-total-1.jpg" data-title="Rehabilitación Oral Anterior" data-tag="Rehabilitación Oral">
+            <img src="assets/casos/caso-rehab-total-1.jpg" alt="Antes y después de rehabilitación oral anterior completa" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Rehabilitación Oral</span>
+              <strong>Transformación Anterior</strong>
+            </div>
+          </button>
+
+          <button class="case-card reveal" type="button" data-case-cat="diseno" data-src="assets/casos/caso-carillas-estratificadas-1.jpg" data-title="Carillas en Resina Estratificada" data-tag="Diseño de Sonrisa">
+            <img src="assets/casos/caso-carillas-estratificadas-1.jpg" alt="Antes y después de carillas en resina estratificada" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Diseño de Sonrisa</span>
+              <strong>Carillas en Resina Estratificada</strong>
+            </div>
+          </button>
+
+          <button class="case-card reveal" type="button" data-case-cat="restauracion" data-src="assets/casos/caso-ortodoncia-estetica.jpg" data-title="Ortodoncia + Acabado Estético" data-tag="Ortodoncia y Restauración">
+            <img src="assets/casos/caso-ortodoncia-estetica.jpg" alt="Antes y después de ortodoncia con acabado estético" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Ortodoncia</span>
+              <strong>Ortodoncia + Estética Final</strong>
+            </div>
+          </button>
+
+          <button class="case-card reveal" type="button" data-case-cat="rehabilitacion" data-src="assets/casos/caso-rehab-total-2.jpg" data-title="Rehabilitación y Recuperación de Pieza" data-tag="Rehabilitación Oral">
+            <img src="assets/casos/caso-rehab-total-2.jpg" alt="Antes y después de rehabilitación oral con reposición dental" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Rehabilitación Oral</span>
+              <strong>Recuperación Funcional y Estética</strong>
+            </div>
+          </button>
+
+          <button class="case-card reveal" type="button" data-case-cat="restauracion" data-src="assets/casos/caso-reconstruccion-1.jpg" data-title="Reconstrucción de Fractura Dental" data-tag="Ortodoncia y Restauración">
+            <img src="assets/casos/caso-reconstruccion-1.jpg" alt="Antes y después de reconstrucción estética de fractura dental" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Restauración Estética</span>
+              <strong>Reconstrucción de Fractura</strong>
+            </div>
+          </button>
+
+          <button class="case-card reveal" type="button" data-case-cat="diseno" data-src="assets/casos/caso-diseno-sonrisa-1.jpg" data-title="Detalle de Diseño de Sonrisa" data-tag="Diseño de Sonrisa">
+            <img src="assets/casos/caso-diseno-sonrisa-1.jpg" alt="Detalle de antes y después de diseño de sonrisa" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Diseño de Sonrisa</span>
+              <strong>Luminosidad y Simetría</strong>
+            </div>
+          </button>
+
+          <!-- Extra cases revealed with "Ver más casos" or when filtering -->
+          <button class="case-card extra-case reveal" type="button" data-case-cat="diseno" data-src="assets/casos/caso-diseno-masculino-2.jpg" data-title="Estética Masculina Natural" data-tag="Diseño de Sonrisa">
+            <img src="assets/casos/caso-diseno-masculino-2.jpg" alt="Antes y después de diseño de sonrisa masculino natural" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Diseño de Sonrisa</span>
+              <strong>Acabado Masculino Natural</strong>
+            </div>
+          </button>
+
+          <button class="case-card extra-case reveal" type="button" data-case-cat="rehabilitacion" data-src="assets/casos/caso-rehab-protesis-1.jpg" data-title="Prótesis Fija Anterior" data-tag="Rehabilitación Oral">
+            <img src="assets/casos/caso-rehab-protesis-1.jpg" alt="Antes y después de prótesis fija anterior en Smile Studio" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Rehabilitación Oral</span>
+              <strong>Prótesis Fija Anterior</strong>
+            </div>
+          </button>
+
+          <button class="case-card extra-case reveal" type="button" data-case-cat="rehabilitacion" data-src="assets/casos/caso-rehab-completa.jpg" data-title="Rehabilitación Oral Completa" data-tag="Rehabilitación Oral">
+            <img src="assets/casos/caso-rehab-completa.jpg" alt="Antes y después de rehabilitación oral completa" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Rehabilitación Oral</span>
+              <strong>Volver a Sonreír es Posible</strong>
+            </div>
+          </button>
+
+          <button class="case-card extra-case reveal" type="button" data-case-cat="diseno" data-src="assets/casos/caso-carillas-detalle.jpg" data-title="Detalle Macro · Carillas Estratificadas" data-tag="Diseño de Sonrisa">
+            <img src="assets/casos/caso-carillas-detalle.jpg" alt="Detalle macro de carillas estratificadas" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Alta Estética</span>
+              <strong>Textura y Translucidez Natural</strong>
+            </div>
+          </button>
+
+          <button class="case-card extra-case reveal" type="button" data-case-cat="diseno" data-src="assets/casos/caso-carillas-macro.jpg" data-title="Precisión Macro en Alta Estética" data-tag="Diseño de Sonrisa">
+            <img src="assets/casos/caso-carillas-macro.jpg" alt="Detalle macro dental en Smile Studio" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Alta Estética</span>
+              <strong>Detalle y Acabado Clínico</strong>
+            </div>
+          </button>
+
+          <button class="case-card extra-case reveal" type="button" data-case-cat="diseno" data-src="assets/casos/caso-diseno-natural.jpg" data-title="Diseño de Sonrisa Armónico" data-tag="Diseño de Sonrisa">
+            <img src="assets/casos/caso-diseno-natural.jpg" alt="Antes y después de sonrisa armónica" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Diseño de Sonrisa</span>
+              <strong>Sonrisa Fresca y Natural</strong>
+            </div>
+          </button>
+
+          <button class="case-card extra-case reveal" type="button" data-case-cat="diseno" data-src="assets/casos/caso-diseno-armonico.jpg" data-title="Diseño Estético Personalizado" data-tag="Diseño de Sonrisa">
+            <img src="assets/casos/caso-diseno-armonico.jpg" alt="Antes y después de diseño estético personalizado" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Diseño de Sonrisa</span>
+              <strong>Diseño Personalizado</strong>
+            </div>
+          </button>
+
+          <button class="case-card extra-case reveal" type="button" data-case-cat="rehabilitacion" data-src="assets/casos/caso-rehab-puente.jpg" data-title="Rehabilitación de Sector Posterior" data-tag="Rehabilitación Oral">
+            <img src="assets/casos/caso-rehab-puente.jpg" alt="Antes y después de prótesis fija lateral" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Rehabilitación Oral</span>
+              <strong>Prótesis Fija de Precisión</strong>
+            </div>
+          </button>
+
+          <button class="case-card extra-case reveal" type="button" data-case-cat="restauracion" data-src="assets/casos/caso-reconstruccion-2.jpg" data-title="Restauración Dental Directa" data-tag="Ortodoncia y Restauración">
+            <img src="assets/casos/caso-reconstruccion-2.jpg" alt="Antes y después de restauración dental directa" loading="lazy" />
+            <div class="case-overlay">
+              <span class="case-tag">Restauración Dental</span>
+              <strong>Reconstrucción Conservadora</strong>
+            </div>
+          </button>
+        </div>
+
+        <div class="cases-more-wrap">
+          <button id="btn-more-cases" class="btn btn-outline" type="button">
+            Ver todos los casos reales (18)
+          </button>
+        </div>
+      </div>
+    </section>
+
     <!-- Specialties & Treatments -->
-    <section class="section" id="especialidades">
+    <section class="section section-tinted" id="especialidades">
       <div class="container">
         <div class="section-head reveal">
           <div>
@@ -245,33 +432,59 @@
             </h2>
           </div>
           <p class="section-desc">
-            Odontología integral y de alta estética en un mismo espacio, respaldada por un equipo
-            multidisciplinario de especialistas.
+            Todo comienza con una base sana en <strong>Odontología General</strong> y continúa con
+            nuestro equipo multidisciplinario de especialistas en un mismo lugar.
           </p>
         </div>
 
         <!-- Interactive Category Filter -->
         <div class="filter-bar reveal" role="tablist" aria-label="Filtrar tratamientos">
           <button class="filter-btn active" type="button" data-filter="all" role="tab" aria-selected="true">
-            Todos
+            Todas (8)
+          </button>
+          <button class="filter-btn" type="button" data-filter="base" role="tab" aria-selected="false">
+            Odontología General y Salud
           </button>
           <button class="filter-btn" type="button" data-filter="estetica" role="tab" aria-selected="false">
             Alta Estética
           </button>
           <button class="filter-btn" type="button" data-filter="rehabilitacion" role="tab" aria-selected="false">
-            Rehabilitación e Implantes
-          </button>
-          <button class="filter-btn" type="button" data-filter="integral" role="tab" aria-selected="false">
-            Ortodoncia y Salud Integral
+            Rehabilitación y Cirugía
           </button>
         </div>
 
-        <div class="services-grid" id="services-grid">
-          <!-- Featured Flagship Card -->
+        <div class="services-grid services-grid-4" id="services-grid">
+          <!-- 01 Odontología General -->
+          <article class="service-card reveal" data-category="base">
+            <div class="service-top">
+              <span class="service-badge subtle">DONDE EMPIEZA TODO</span>
+              <span class="service-num">01</span>
+            </div>
+            <h3>Odontología General</h3>
+            <p>
+              El punto de partida de todo tratamiento: devolvemos la salud a tus dientes antes de
+              cualquier procedimiento estético o rehabilitador.
+            </p>
+            <ul class="service-list">
+              <li>Limpiezas dentales profundas y profilaxis</li>
+              <li>Calzas y restauraciones estéticas en resina</li>
+              <li>Diagnóstico integral y prevención de caries</li>
+            </ul>
+            <a
+              class="service-link"
+              href="https://wa.me/584129765615?text=Hola%20Smile%20Studio%20%E2%9C%A8%20Quiero%20agendar%20una%20consulta%20de%20Odontolog%C3%ADa%20General%20(limpieza%20o%20calzas)%20%F0%9F%A6%B7"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar por WhatsApp <span>→</span>
+            </a>
+          </article>
+
+          <!-- 02 Featured Flagship Card -->
           <article class="service-card featured reveal" data-category="estetica">
             <div class="service-top">
               <span class="service-badge">ESPECIALIDAD INSIGNIA</span>
-              <span class="service-num">01</span>
+              <span class="service-num">02</span>
             </div>
             <h3>Diseño de Sonrisa &amp; Carillas</h3>
             <p>
@@ -294,10 +507,11 @@
             </a>
           </article>
 
+          <!-- 03 Rehabilitación Oral -->
           <article class="service-card reveal" data-category="rehabilitacion">
             <div class="service-top">
               <span class="service-badge subtle">REHABILITACIÓN</span>
-              <span class="service-num">02</span>
+              <span class="service-num">03</span>
             </div>
             <h3>Rehabilitación Oral &amp; Prótesis Fija</h3>
             <p>
@@ -319,49 +533,25 @@
             </a>
           </article>
 
-          <article class="service-card reveal" data-category="rehabilitacion">
+          <!-- 04 Periodoncia -->
+          <article class="service-card reveal" data-category="base">
             <div class="service-top">
-              <span class="service-badge subtle">CIRUGÍA</span>
-              <span class="service-num">03</span>
-            </div>
-            <h3>Cirugía Bucal e Implantes</h3>
-            <p>
-              Reemplazo seguro y definitivo de piezas ausentes mediante implantes dentales y
-              procedimientos quirúrgicos mínimamente invasivos.
-            </p>
-            <ul class="service-list">
-              <li>Implantes dentales oseointegrados</li>
-              <li>Extracción de cordales y cirugía bucal</li>
-              <li>Planificación precisa y segura</li>
-            </ul>
-            <a
-              class="service-link"
-              href="https://wa.me/584129765615?text=Hola%20Smile%20Studio%20%E2%9C%A8%20Quiero%20informaci%C3%B3n%20sobre%20Cirug%C3%ADa%20Bucal%20e%20Implantes%20%F0%9F%A6%B7"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Consultar por WhatsApp <span>→</span>
-            </a>
-          </article>
-
-          <article class="service-card reveal" data-category="estetica">
-            <div class="service-top">
-              <span class="service-badge subtle">ESTÉTICA FACIAL</span>
+              <span class="service-badge subtle">ENCÍAS SANAS</span>
               <span class="service-num">04</span>
             </div>
-            <h3>Armonización Orofacial</h3>
+            <h3>Periodoncia</h3>
             <p>
-              Realce sutil y equilibrado del tercio facial para complementar tu sonrisa respetando
-              siempre tu expresión y rasgos naturales.
+              Cuidado especializado de tus encías y tejidos de soporte, esencial para mantener
+              dientes firmes y una sonrisa saludable a largo plazo.
             </p>
             <ul class="service-list">
-              <li>Evaluación facial personalizada</li>
-              <li>Equilibrio labial y perfilado natural</li>
-              <li>Resultados armónicos y discretos</li>
+              <li>Tratamiento de gingivitis y periodontitis</li>
+              <li>Raspado y limpieza periodontal profunda</li>
+              <li>Estética y contorno gingival</li>
             </ul>
             <a
               class="service-link"
-              href="https://wa.me/584129765615?text=Hola%20Smile%20Studio%20%E2%9C%A8%20Quiero%20informaci%C3%B3n%20sobre%20Armonizaci%C3%B3n%20Orofacial%20%F0%9F%A6%B7"
+              href="https://wa.me/584129765615?text=Hola%20Smile%20Studio%20%E2%9C%A8%20Quiero%20informaci%C3%B3n%20sobre%20Periodoncia%20y%20salud%20de%20enc%C3%ADas%20%F0%9F%A6%B7"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -369,10 +559,37 @@
             </a>
           </article>
 
-          <article class="service-card reveal" data-category="integral">
+          <!-- 05 Endodoncia -->
+          <article class="service-card reveal" data-category="base">
+            <div class="service-top">
+              <span class="service-badge subtle">CONSERVADORA</span>
+              <span class="service-num">05</span>
+            </div>
+            <h3>Endodoncia</h3>
+            <p>
+              Tratamientos de conducto modernos y delicados enfocados en aliviar el dolor y
+              conservar tus dientes naturales de forma segura.
+            </p>
+            <ul class="service-list">
+              <li>Tratamiento de conductos con confort</li>
+              <li>Retratamientos endodónticos</li>
+              <li>Preservación de piezas naturales</li>
+            </ul>
+            <a
+              class="service-link"
+              href="https://wa.me/584129765615?text=Hola%20Smile%20Studio%20%E2%9C%A8%20Quiero%20informaci%C3%B3n%20sobre%20Endodoncia%20%F0%9F%A6%B7"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar por WhatsApp <span>→</span>
+            </a>
+          </article>
+
+          <!-- 06 Ortodoncia -->
+          <article class="service-card reveal" data-category="base">
             <div class="service-top">
               <span class="service-badge subtle">ALINEACIÓN</span>
-              <span class="service-num">05</span>
+              <span class="service-num">06</span>
             </div>
             <h3>Ortodoncia</h3>
             <p>
@@ -394,24 +611,51 @@
             </a>
           </article>
 
-          <article class="service-card reveal" data-category="integral">
+          <!-- 07 Cirugía Bucal e Implantes -->
+          <article class="service-card reveal" data-category="rehabilitacion">
             <div class="service-top">
-              <span class="service-badge subtle">SALUD BUCAL</span>
-              <span class="service-num">06</span>
+              <span class="service-badge subtle">CIRUGÍA</span>
+              <span class="service-num">07</span>
             </div>
-            <h3>Endodoncia, Periodoncia y Prevención</h3>
+            <h3>Cirugía Bucal e Implantes</h3>
             <p>
-              Cuidado integral de tus dientes y encías: limpiezas profundas, tratamiento de
-              conductos y odontología general preventiva.
+              Reemplazo seguro y definitivo de piezas ausentes mediante implantes dentales y
+              procedimientos quirúrgicos mínimamente invasivos.
             </p>
             <ul class="service-list">
-              <li>Limpieza dental profunda y profilaxis</li>
-              <li>Endodoncia conservadora</li>
-              <li>Tratamiento periodontal y salud gingival</li>
+              <li>Implantes dentales oseointegrados</li>
+              <li>Extracción de cordales y cirugía bucal</li>
+              <li>Planificación precisa y segura</li>
             </ul>
             <a
               class="service-link"
-              href="https://wa.me/584129765615?text=Hola%20Smile%20Studio%20%E2%9C%A8%20Quiero%20agendar%20una%20Limpieza%20o%20Consulta%20General%20%F0%9F%A6%B7"
+              href="https://wa.me/584129765615?text=Hola%20Smile%20Studio%20%E2%9C%A8%20Quiero%20informaci%C3%B3n%20sobre%20Cirug%C3%ADa%20Bucal%20e%20Implantes%20%F0%9F%A6%B7"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Consultar por WhatsApp <span>→</span>
+            </a>
+          </article>
+
+          <!-- 08 Armonización Orofacial -->
+          <article class="service-card reveal" data-category="estetica">
+            <div class="service-top">
+              <span class="service-badge subtle">ESTÉTICA FACIAL</span>
+              <span class="service-num">08</span>
+            </div>
+            <h3>Armonización Orofacial</h3>
+            <p>
+              Realce sutil y equilibrado del tercio facial para complementar tu sonrisa respetando
+              siempre tu expresión y rasgos naturales.
+            </p>
+            <ul class="service-list">
+              <li>Evaluación facial personalizada</li>
+              <li>Equilibrio labial y perfilado natural</li>
+              <li>Resultados armónicos y discretos</li>
+            </ul>
+            <a
+              class="service-link"
+              href="https://wa.me/584129765615?text=Hola%20Smile%20Studio%20%E2%9C%A8%20Quiero%20informaci%C3%B3n%20sobre%20Armonizaci%C3%B3n%20Orofacial%20%F0%9F%A6%B7"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -423,7 +667,7 @@
     </section>
 
     <!-- About Dra. Katiuska Terán -->
-    <section class="section section-tinted" id="doctora">
+    <section class="section" id="doctora">
       <div class="container doctor-grid">
         <div class="doctor-media reveal">
           <div class="doctor-photo-main">
@@ -725,6 +969,34 @@
     <span>Agendar cita</span>
   </a>
 
-  <script src="script.js?v=1" defer></script>
+  <!-- Fullscreen Case Lightbox Modal -->
+  <div id="case-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-inner">
+      <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Cerrar foto">✕</button>
+      <button id="lightbox-prev" class="lightbox-nav prev" type="button" aria-label="Caso anterior">‹</button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="" alt="" />
+        <figcaption class="lightbox-caption">
+          <div>
+            <span id="lightbox-tag" class="lightbox-tag"></span>
+            <strong id="lightbox-title"></strong>
+          </div>
+          <a
+            id="lightbox-wa"
+            class="btn btn-wa-solid btn-sm"
+            href="https://wa.me/584129765615"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            💬 Consultar caso similar
+          </a>
+        </figcaption>
+      </figure>
+      <button id="lightbox-next" class="lightbox-nav next" type="button" aria-label="Siguiente caso">›</button>
+    </div>
+  </div>
+
+  <script src="script.js?v=2" defer></script>
 </body>
 </html>
